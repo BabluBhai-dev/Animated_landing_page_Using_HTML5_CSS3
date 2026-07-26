@@ -23,6 +23,12 @@ nav{
 .logo{
     font-size: 32px;
 }
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
 /* floating circle */
 
 .circle {
