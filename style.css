@@ -1,21 +1,48 @@
-*{
-    margin:0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial,sans-serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
 /* floating circle */
 
-.circle{
-    position: absolute;
-    border-radius: 50%;
-    background-color: rgb(56, 189, 248,0.2);
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgb(56, 189, 248, 0.2);
+  animation: float 5s infinite ease-in-out;
 }
 
-.circle1{
-    width: 220px;
-    height: 220px;
-    left: 8%;
-    top: 18%;
+.circle1 {
+  width: 220px;
+  height: 220px;
+  left: 8%;
+  top: 18%;
+}
+
+.circle2 {
+  width: 160px;
+  height: 160px;
+
+  right: 10%;
+  bottom: 15%;
+
+  animation-delay: 2s;
+}
+
+/* KEYFRAMES */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-35px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
 }
