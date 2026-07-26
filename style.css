@@ -49,6 +49,10 @@ ul li a::after{
     background:#38bdf8 ;
     transition: 0.4s;
 }
+
+ul li a:hover::after{
+    width: 100%;
+}
 /* floating circle */
 
 .circle {
