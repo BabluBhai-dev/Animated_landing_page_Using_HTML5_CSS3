@@ -29,6 +29,13 @@ ul{
     list-style: none;
     gap: 40px;
 }
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
 /* floating circle */
 
 .circle {
