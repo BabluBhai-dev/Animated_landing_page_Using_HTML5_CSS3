@@ -4,3 +4,18 @@
     box-sizing: border-box;
     font-family: Arial,sans-serif;
 }
+
+/* floating circle */
+
+.circle{
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgb(56, 189, 248,0.2);
+}
+
+.circle1{
+    width: 220px;
+    height: 220px;
+    left: 8%;
+    top: 18%;
+}
