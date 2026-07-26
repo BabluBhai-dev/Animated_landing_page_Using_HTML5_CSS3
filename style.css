@@ -5,6 +5,16 @@
   font-family: Arial, sans-serif;
 }
 
+body{
+    background: #0f172a;
+    color: white;
+    overflow: hidden;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
 /* floating circle */
 
 .circle {
