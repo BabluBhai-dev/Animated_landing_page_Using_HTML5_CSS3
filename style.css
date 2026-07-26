@@ -63,6 +63,11 @@ ul li a:hover::after{
     flex-direction: column;
     text-align: center;
 }
+
+.hero h1{
+    font-size: 65px;
+    animation: fadeUp 1s ease;
+}
 /* floating circle */
 
 .circle {
