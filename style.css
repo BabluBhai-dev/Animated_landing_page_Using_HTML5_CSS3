@@ -11,11 +11,17 @@ body{
     overflow: hidden;
 }
 
+/* Navbar */
+
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 25px 80px;
+}
+
+.logo{
+    font-size: 32px;
 }
 /* floating circle */
 
