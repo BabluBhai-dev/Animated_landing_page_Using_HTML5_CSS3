@@ -76,6 +76,11 @@ ul li a:hover::after{
     animation: fadeUp 1.3s ease;
 }
 
+/* button */
+.buttons{
+    display: flex;
+    gap: 20px;
+}
 /* floating circle */
 
 .circle {
