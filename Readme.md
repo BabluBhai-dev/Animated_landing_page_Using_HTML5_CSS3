@@ -1,3 +1,3 @@
 ## Animated Landing Page.
 
-![video](Animated_Page.mp4);
+![▶ Watch the Demo](Animated_Page.mp4);
